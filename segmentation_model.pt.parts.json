@@ -1,0 +1,10 @@
+{
+  "filename": "segmentation_model.pt",
+  "size": 1287616053,
+  "sha256": "8960b08d50038b4dca4f0b26379189f9d20bfa92010608a6e02f412309bc33d9",
+  "parts": [
+    "segmentation_model.pt.part.00",
+    "segmentation_model.pt.part.01",
+    "segmentation_model.pt.part.02"
+  ]
+}

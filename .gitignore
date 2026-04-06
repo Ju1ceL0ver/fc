@@ -1,0 +1,8 @@
+.venv/
+output/
+release/
+segmentation_model.pt
+segmentation_model.pt.assembling
+__pycache__/
+*.pyc
+.DS_Store
